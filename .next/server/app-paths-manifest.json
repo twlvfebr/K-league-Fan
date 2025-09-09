@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/calendar/[date]/page": "app/calendar/[date]/page.js"
+}
